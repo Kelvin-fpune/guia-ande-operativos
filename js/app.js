@@ -997,7 +997,8 @@ async function configurarGenerar() {
       '<p class="ayuda" style="margin-top:12px">Pasale a la estudiante solo el <b>usuario</b> y la <b>contraseña</b>. El token no se lo des a nadie.</p></div>';
     window.ACCESO = { v: 1, cuentas: [cifrado] };
     $("cfToken").value = ""; $("cfCla").value = ""; $("cfCla2").value = "";
-    msg.textContent = "";
+    msg.textContent = "Listo: el archivo está más abajo. (Por seguridad se borraron el token y las contraseñas de los campos.)";
+    $("cfRes").scrollIntoView({ behavior: "smooth", block: "center" });
   } catch (e) {
     msg.textContent = e.message === "token" ? "El token no tiene permiso para leer el archivo." : e.message === "servidor" ? "GitHub no respondió bien; probá de nuevo." : (e.name === "AbortError" ? "Sin respuesta de GitHub." : e.message);
   }
