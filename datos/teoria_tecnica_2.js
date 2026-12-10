@@ -59,7 +59,7 @@ M.temas.push(
 <p>La regla básica: <b>cuanto mayor es la tensión, mayor la distancia</b> que hay que mantener, porque el aire puede "romperse" y formar un arco sin llegar a tocar el conductor.</p>
 <ul><li><b>Zona de peligro</b>: el espacio alrededor de un conductor con tensión donde un acercamiento puede producir un arco o un contacto. Solo se entra con procedimientos de trabajo con tensión y personal habilitado.</li>
 <li><b>Zona de proximidad</b>: un espacio más amplio alrededor de la zona de peligro, donde hay que trabajar con cuidado para no invadirla (con herramientas, escaleras, brazos de grúas, ramas).</li>
-<li>Las distancias mínimas de los conductores a edificios, calles, árboles y al suelo y las distancias de trabajo están en los <b>Reglamentos de BT y MT</b> y en los procedimientos de seguridad de la ANDE: consultalos en la bibliografía oficial. Ejemplo de referencia internacional (OSHA, EE.UU.): una persona no calificada no debe acercarse a menos de <b>3 m</b> de una línea de hasta 50 kV.</li>
+<li><b>Según los reglamentos de la ANDE</b>: los conductores de <b>MT</b> deben estar como mínimo a <b>6 m</b> del suelo; las líneas aéreas de <b>BT</b>, a <b>5 m</b> donde pasan vehículos y <b>3,5 m</b> donde solo pasan peatones; entre una línea de MT de 23 kV y una de BT en el mismo poste, <b>1,20 m</b> de separación vertical; las partes con tensión de un <b>puesto aéreo</b>, a <b>5 m</b> o más del suelo. Ver el tema 19 para todos los valores. Las distancias de trabajo (de acercamiento) las fijan los procedimientos de seguridad de la ANDE. Como referencia internacional (OSHA, EE.UU.), una persona no calificada no debe acercarse a menos de <b>3 m</b> de una línea de hasta 50 kV.</li>
 <li>Al operar vehículos con brazo hidráulico, grúas o escaleras cerca de líneas: verificar la altura y mantener la distancia en todo el movimiento.</li></ul>
 <h4>Primeros auxilios ante un accidente eléctrico</h4>
 <ol><li><b>No tocar</b> al accidentado mientras esté en contacto con la tensión.</li>
@@ -127,7 +127,7 @@ M.temas.push(
 <li>Tablero trifásico: entre fases ≈ 380 V; fase–neutro ≈ 220 V. Si una fase da mucho menos, puede haber una fase caída o un fusible abierto.</li>
 <li>Continuidad: ≈ 0 Ω (o pitido) = conductor sano; OL = conductor cortado.</li>
 <li>Aislamiento de un cable: debe dar valores <b>altos</b> (megaohmios); un valor bajo indica humedad o deterioro.</li>
-<li>Tensión de la red: la tolerancia habitual es de unos ±5 a ±10 % del valor nominal (consultar el reglamento).</li></ul>
+<li>Tensión de la red: según el Reglamento de BT de la ANDE se admite <b>±10 %</b> del valor nominal (220 V → de 198 a 242 V) y la frecuencia ±2 % (49 a 51 Hz).</li></ul>
 <h4>Medición en alta tensión: transformadores de medida</h4>
 <ul><li><b>TC (transformador de corriente)</b>: reduce la corriente a 5 A o 1 A en el secundario (ej.: 400/5 A). Su secundario <b>nunca se debe dejar abierto</b> con carga en el primario: aparece una tensión peligrosísima. Para retirar un instrumento, primero se <b>cortocircuita</b> el secundario.</li>
 <li><b>TP o TT (transformador de potencial)</b>: reduce la tensión a 110 V (o 110/√3 V) en el secundario. Su secundario <b>nunca se debe cortocircuitar</b>.</li>
@@ -254,11 +254,13 @@ M.temas.push(
 <li><b>Puesta a tierra</b> en el tablero del cliente.</li></ul>
 <h4>Potencia solicitada y nivel de suministro</h4>
 <ul><li>En BT la potencia solicitada la fija la llave limitadora o TM de la instalación; con ella se calculan la tasa de conexión y el depósito de garantía.</li>
-<li>Según el Pliego N.º 21, las potencias solicitadas hasta aproximadamente <b>41 kW</b> se sirven en <b>baja tensión</b>; por encima de cierto límite, el suministro es en <b>media tensión</b> (verificá los valores exactos en el pliego vigente).</li></ul>
+<li>Según el <b>Reglamento de BT</b> (14.5): si la carga instalada <b>no pasa de 10 kW</b>, la acometida es <b>monofásica</b>; si pasa de <b>10 kW</b>, es <b>trifásica</b> y las cargas se reparten equilibradas entre las tres fases. Según el Pliego N.º 21, las potencias solicitadas hasta aproximadamente <b>41 kW</b> se sirven en <b>baja tensión</b>; por encima de cierto límite, el suministro es en <b>media tensión</b>.</li>
+<li><b>Reglas del Reglamento de BT para la acometida</b> (11.4): cada propiedad tiene <b>un solo servicio</b>; el conductor del servicio es de <b>4 mm² de cobre</b> como mínimo hasta 20 m de largo y de <b>6 mm²</b> si es más largo, <b>sin empalmes ni derivaciones</b>; la altura de llegada del servicio es <b>5 m</b>. El material lo compra el usuario y lo instala la ANDE; una vez conectado, queda a cargo de la ANDE y el usuario no puede tocarlo.</li>
+<li>El <b>medidor</b> va en un nicho, un pilar (mínimo 45 × 30 cm) o un cajón tipo ANDE en un poste, <b>accesible desde la calle</b>, a una altura de entre <b>0,60 m y 1,80 m</b> sobre la vereda.</li>
 <div class="ej"><b>Ejemplo:</b> una llave trifásica de 3 × 63 A en 380 V permite una potencia de √3 × 380 × 63 ≈ <b>41,5 kVA</b>.</div>
 <h4>Buenas prácticas de conexión</h4>
 <ul><li>Respetar la <b>secuencia</b>: el neutro se conecta <b>primero</b> y se desconecta <b>último</b>.</li>
-<li>Respetar las alturas mínimas sobre calles y veredas y las distancias a ventanas y balcones (Reglamento de BT).</li>
+<li>Respetar las alturas mínimas: 5 m sobre calles y 3,5 m sobre lugares solo de peatones (Reglamento de BT, 32), y mantener las líneas a 1 m o más de ventanas, terrazas y escaleras.</li>
 <li>No hacer empalmes en el vano de la acometida; usar conectores adecuados (en especial entre cobre y aluminio, conectores bimetálicos).</li>
 <li>Precintar el medidor y la caja de medición.</li></ul>
 <p><b>Conexiones clandestinas</b> ("enganches"): son peligrosas (riesgo de electrocución, incendio, sobrecarga de transformadores) y constituyen pérdida no técnica de energía. Su detección forma parte del control de pérdidas.</p>`},
@@ -320,6 +322,43 @@ M.temas.push(
 <div class="ej"><b>3. Fusible de un transformador quemado.</b> No reponer sin buscar la causa: inspeccionar la red de BT (cortocircuito, sobrecarga), medir la carga con la pinza. Reponer con la pértiga y el EPP, con el fusible de la capacidad correcta.</div>
 <div class="ej"><b>4. Tensión baja en el extremo de una red.</b> Puede ser sobrecarga del transformador, conductor de sección insuficiente o red muy larga (caída de tensión), conexiones flojas o un desequilibrio de fases.</div>
 <div class="ej"><b>5. Alarma de temperatura alta en un transformador de una subestación.</b> Verificar en el lugar el termómetro, el nivel de aceite y los ventiladores; medir la carga; informar al centro de control y seguir sus instrucciones.</div>
-<div class="ej"><b>6. Actuó la protección y abrió un interruptor.</b> Registrar las señalizaciones y relés actuados, la hora y los valores; informar al centro de control; <b>no reponer</b> sin su autorización.</div>`}
+<div class="ej"><b>6. Actuó la protección y abrió un interruptor.</b> Registrar las señalizaciones y relés actuados, la hora y los valores; informar al centro de control; <b>no reponer</b> sin su autorización.</div>`},
+{id:"tt-19", titulo:"19. Reglamentos de BT y MT de la ANDE: valores clave", html:`
+<p>Resumen de los datos con número de los <b>Reglamentos de Baja y Media Tensión</b> de la ANDE (la bibliografía oficial del temario). Son reglamentos antiguos (de los años 70) para las instalaciones que se conectan a la red de la ANDE; algunos valores comerciales, como el factor de potencia que se factura, hoy los fija el Pliego de Tarifas.</p>
+<h4>Reglamento de Baja Tensión</h4>
+<table><tr><th>Tema</th><th>Valor</th></tr>
+<tr><td>Qué es baja tensión</td><td>Instalaciones con tensión de servicio <b>igual o menor a 1.000 V</b>.</td></tr>
+<tr><td>Sistemas de la ANDE en BT</td><td><b>Trifásico con neutro aterrado: 380 V entre fases y 220 V fase-neutro</b> (el normal). En redes antiguas: trifásico de 220 V sin neutro, o monofásico trifilar de 220 V.</td></tr>
+<tr><td>Tolerancias</td><td>Tensión <b>±10 %</b>; frecuencia <b>±2 %</b> (50 Hz).</td></tr>
+<tr><td>Aislación de conductores y aparatos</td><td>Para <b>600 V</b> como mínimo.</td></tr>
+<tr><td>Partes metálicas (cajas, tableros, carcasas)</td><td>Deben conectarse a tierra. No se usan como tierra las bajadas de pararrayos ni las cañerías de gas o combustibles.</td></tr>
+<tr><td>Resistencia del electrodo de tierra</td><td>No más de <b>10 Ω</b> en instalaciones nuevas; <b>25 Ω</b> en antiguas.</td></tr>
+<tr><td>Cobre de los conductores</td><td>Resistencia máxima 17,84 Ω por km para 1 mm² a 20 °C (ρ ≈ 0,0178 Ω·mm²/m).</td></tr>
+<tr><td>Circuito monofásico</td><td>Carga máxima <b>10 A</b> (2.200 W con fp 1).</td></tr>
+<tr><td>Acometida monofásica o trifásica</td><td>Hasta <b>10 kW</b> instalados: monofásica. Más de 10 kW: <b>trifásica</b>, equilibrando las fases.</td></tr>
+<tr><td>Caída de tensión máxima</td><td>Iluminación: <b>4 %</b> (2 % en el alimentador + 2 % en el circuito). Fuerza motriz o calefacción: <b>5 %</b> (4 % + 1 %).</td></tr>
+<tr><td>Acometida (servicio)</td><td>Un solo servicio por propiedad. Conductor mínimo <b>4 mm² Cu</b> (hasta 20 m), <b>6 mm²</b> si es más largo; sin empalmes. Altura de llegada: <b>5 m</b>.</td></tr>
+<tr><td>Medidor</td><td>Accesible desde la calle, a <b>0,60–1,80 m</b> del piso de la vereda.</td></tr>
+<tr><td>Líneas aéreas de BT: altura mínima</td><td><b>5 m</b> con tránsito de vehículos; <b>3,5 m</b> solo peatones.</td></tr>
+<tr><td>Líneas en el mismo poste</td><td>De arriba hacia abajo en <b>orden decreciente de tensión</b>; teléfono y señales, abajo. Separación vertical: <b>1,20 m</b> entre MT de 23 kV y BT; 60 cm entre líneas de BT y entre BT y teléfono.</td></tr>
+<tr><td>Líneas aéreas y edificios</td><td>A no menos de <b>1 m</b> de ventanas, terrazas y escaleras; fuera del alcance de la mano. No pasar sobre terrenos de terceros sin permiso escrito.</td></tr></table>
+<p><b>Resistencia de aislación mínima</b> (contra tierra), según la corriente máxima del circuito:</p>
+<table><tr><th>Corriente del circuito</th><th>Mínimo</th></tr>
+<tr><td>Hasta 10 A</td><td>600.000 Ω</td></tr><tr><td>11 a 30 A</td><td>500.000 Ω</td></tr><tr><td>31 a 60 A</td><td>400.000 Ω</td></tr>
+<tr><td>61 a 100 A</td><td>300.000 Ω</td></tr><tr><td>101 a 200 A</td><td>200.000 Ω</td></tr><tr><td>201 a 400 A</td><td>100.000 Ω</td></tr><tr><td>Más de 400 A</td><td>50.000 Ω</td></tr></table>
+<h4>Reglamento de Media Tensión</h4>
+<table><tr><th>Tema</th><th>Valor</th></tr>
+<tr><td>Sistema de la ANDE en MT</td><td>Trifásico con <b>neutro aterrado</b>, <b>23.000 V</b> entre fases (≈ 13,2 kV fase-neutro). En redes antiguas, 6.000 V sin neutro.</td></tr>
+<tr><td>Tolerancias</td><td>Frecuencia ±2 %; tensión ±5 %.</td></tr>
+<tr><td>Puesta a tierra (instalaciones y puestos)</td><td>No más de <b>5 Ω</b> en cualquier época del año. Si con un electrodo no alcanza, se agregan otros separados <b>3 m</b> como mínimo.</td></tr>
+<tr><td>Tierras de líneas aéreas</td><td>Cada tierra individual hasta <b>25 Ω</b>; el conjunto, hasta <b>15 Ω</b>. Conductor de tierra de <b>25 mm² de cobre</b> como mínimo. El neutro se aterra en más de un punto.</td></tr>
+<tr><td>Conductores de MT al suelo</td><td>Mínimo <b>6 m</b> en las peores condiciones (con más flecha).</td></tr>
+<tr><td>Separación entre circuitos</td><td>En la misma estructura, nunca menos de <b>65 cm</b>. En estructuras distintas: la flecha máxima + 1 cm por kV, y nunca menos de <b>1 m</b>.</td></tr>
+<tr><td>Servicio (acometida) en MT</td><td>Sale de un poste de la ANDE; conductor mínimo <b>10 mm² de cobre</b> (o aluminio equivalente); vano libre de <b>50 m</b> como máximo.</td></tr>
+<tr><td>Puestos de transformación aéreos</td><td>Partes con tensión a <b>5 m</b> o más del suelo (3,5 m si hay una malla metálica aterrada de protección).</td></tr>
+<tr><td>Seccionadores y seccionadores fusibles</td><td>Instalados de modo que <b>no puedan cerrarse por la gravedad</b> (si no, con enclavamiento), en lugar accesible y visible; se operan con pértiga.</td></tr>
+<tr><td>Protección de una salida según la carga</td><td>Hasta <b>200 kVA</b>: seccionadores fusibles. De <b>200 a 630 kVA</b>: seccionadores de carga con fusibles. Más de 630 kVA: interruptor con protección.</td></tr>
+<tr><td>Factor de potencia (reglamentos)</td><td>No menor a <b>0,8</b> en la demanda máxima. Para la factura rige hoy el Pliego N.º 21: fp medio mensual ≥ <b>0,92</b>.</td></tr></table>
+<div class="tip">Para memorizar: <b>MT al suelo 6 m · BT 5 m (calles) y 3,5 m (peatones) · MT-BT en el mismo poste 1,20 m · tierra en MT 5 Ω · tierra BT nueva 10 Ω · caída de tensión 4 % luz y 5 % motores · monofásica hasta 10 kW</b>.</div>`}
 );
 })();

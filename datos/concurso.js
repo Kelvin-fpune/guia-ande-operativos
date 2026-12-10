@@ -88,7 +88,8 @@ temario: [
     ["Estaciones y subestaciones: equipos y maniobras", "t-tec/tt-14"] ] },
   { parte: "6. Distribución de energía eléctrica", items: [
     ["Redes de MT y BT, puestos de distribución, conductores, postes, equipos", "t-tec/tt-15"],
-    ["Acometidas y suministro", "t-tec/tt-16"] ] },
+    ["Acometidas y suministro", "t-tec/tt-16"],
+    ["Valores clave de los Reglamentos de BT y MT de la ANDE", "t-tec/tt-19"] ] },
   { parte: "7. Comercialización y suministro", items: [
     ["Cliente, tensión de abastecimiento, demanda, horario de punta, grupos, factura, medidores", "t-tec/tt-17"] ] },
   { parte: "Prueba de habilidades (acta del electricista)", items: [

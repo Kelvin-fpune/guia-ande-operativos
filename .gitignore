@@ -3,3 +3,6 @@ progreso.json
 progreso.json.tmp
 __pycache__/
 *.bak
+
+# reglamentos en PDF (material de consulta, no se publica)
+*.pdf
