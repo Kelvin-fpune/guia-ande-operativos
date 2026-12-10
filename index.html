@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#EEF2F8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Guía ANDE">
+<meta name="robots" content="noindex">
+<title>Guía de estudio · ANDE operativos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/gm-estilo.css?v=2026121001">
+<link rel="stylesheet" href="css/guia.css?v=2026121001">
+<script>
+  /* aplica tema y tamaño de letra antes de dibujar, para que no parpadee */
+  try{ var p=JSON.parse(localStorage.getItem("guia-op-prefs")||"{}");
+    if(p.oscuro) document.documentElement.classList.add("oscuro");
+    if(p.letra) document.documentElement.classList.add("letra-"+p.letra); }catch(e){}
+</script>
+</head>
+<body>
+<div class="fondo"><i></i><i></i><i></i></div>
+
+<div class="app">
+  <aside class="lateral vidrio" id="lateral">
+    <div class="marca"><div class="logo">ANDE</div><div><b>Guía de estudio</b><small>Concurso 2026 · Operativos</small></div><button class="btn btn-blanco btn-chico menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menú</button></div>
+    <nav class="nav" id="menu" aria-label="Menú principal"></nav>
+    <div class="guardado" id="guardado"></div>
+  </aside>
+
+  <main>
+    <header class="superior vidrio">
+      <div><h1 id="titulo">Guía de estudio</h1><div class="sub" id="subtitulo"></div></div>
+      <div class="der" id="cabDer"></div>
+    </header>
+    <div id="vista" style="display:flex;flex-direction:column;gap:20px"></div>
+  </main>
+</div>
+
+<div class="aviso vidrio" id="aviso" role="status" aria-live="polite"><i>✓</i><span id="avisoTxt"></span><button id="avisoBtn" class="oculto">Deshacer</button></div>
+<div id="imprimir"></div>
+<input type="file" id="archivoCopia" accept=".json,application/json" hidden>
+
+<script>window.GUIA = []; window.TEORIA = [];</script>
+<script src="datos/concurso.js?v=2026121001"></script>
+<script src="datos/teoria_tecnica_1.js?v=2026121001"></script>
+<script src="datos/teoria_tecnica_2.js?v=2026121001"></script>
+<script src="datos/teoria_guarani.js?v=2026121001"></script>
+<script src="datos/01_fundamentos.js?v=2026121001"></script>
+<script src="datos/02_calculos.js?v=2026121001"></script>
+<script src="datos/03_seguridad.js?v=2026121001"></script>
+<script src="datos/04_mediciones.js?v=2026121001"></script>
+<script src="datos/05_potencia.js?v=2026121001"></script>
+<script src="datos/06_distribucion.js?v=2026121001"></script>
+<script src="datos/07_comercializacion.js?v=2026121001"></script>
+<script src="datos/04_guarani.js?v=2026121001"></script>
+<script src="datos/04b_guarani_mas.js?v=2026121001"></script>
+<script src="datos/generadores.js?v=2026121001"></script>
+<script src="datos/acceso.js?v=2026121001"></script>
+<script src="js/app.js?v=2026121001"></script>
+</body>
+</html>
